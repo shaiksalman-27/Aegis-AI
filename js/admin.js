@@ -8,10 +8,9 @@ async function loadAdminData(){
         // ================= STATS =================
 
 
-        const statsResponse = await fetch(
-            "http://127.0.0.1:8000/admin/stats"
-        );
-
+       const statsResponse = await fetch(
+    "https://aegis-ai-backend-6st7.onrender.com/admin/stats"
+);
 
         const stats = await statsResponse.json();
 
@@ -25,9 +24,8 @@ async function loadAdminData(){
 
 
         const reportResponse = await fetch(
-            "http://127.0.0.1:8000/emergency"
-        );
-
+    "https://aegis-ai-backend-6st7.onrender.com/emergency"
+);
 
         const reports = await reportResponse.json();
 
@@ -143,15 +141,12 @@ async function resolveEmergency(id){
     try{
 
 
-        await fetch(
-
-        `http://127.0.0.1:8000/emergency/${id}?status=Resolved`,
-
-        {
-            method:"PUT"
-        }
-
-        );
+      await fetch(
+`https://aegis-ai-backend-6st7.onrender.com/emergency/${id}?status=Resolved`,
+{
+    method:"PUT"
+}
+);
 
 
         alert(
@@ -186,11 +181,9 @@ async function loadUsers(){
     try{
 
 
-        const response =
-        await fetch(
-        "http://127.0.0.1:8000/users"
-        );
-
+       const response = await fetch(
+    "https://aegis-ai-backend-6st7.onrender.com/users"
+);
 
         const users =
         await response.json();
@@ -342,11 +335,9 @@ async function loadAdminMap(){
 
 
 
-        const response =
-        await fetch(
-        "http://127.0.0.1:8000/emergency"
-        );
-
+        const response = await fetch(
+    "https://aegis-ai-backend-6st7.onrender.com/emergency"
+);
 
 
         const reports =

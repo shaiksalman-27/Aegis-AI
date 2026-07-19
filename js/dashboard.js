@@ -42,10 +42,10 @@ document
     try{
 
         const response = await fetch(
-`http://127.0.0.1:8000/emergency?incident_type=${encodeURIComponent(incident_type)}&location=${encodeURIComponent(location)}&severity=${encodeURIComponent(severity)}&description=${encodeURIComponent(description)}`,
-        {
-            method:"POST"
-        });
+`https://aegis-ai-backend-6st7.onrender.com/emergency?incident_type=${encodeURIComponent(incident_type)}&location=${encodeURIComponent(location)}&severity=${encodeURIComponent(severity)}&description=${encodeURIComponent(description)}`,
+{
+    method:"POST"
+});
 
 
         const data = await response.json();
@@ -167,7 +167,9 @@ async function loadReports(){
 
     try{
 
-        const response = await fetch("http://127.0.0.1:8000/emergency");
+        const response = await fetch(
+    "https://aegis-ai-backend-6st7.onrender.com/emergency"
+);
         const reports = await response.json();
 
         updateStats(reports);
@@ -301,10 +303,9 @@ async function loadMapMarkers(){
 
 
 
-    const response =
-    await fetch(
-    "http://127.0.0.1:8000/emergency"
-    );
+  const response = await fetch(
+    "https://aegis-ai-backend-6st7.onrender.com/emergency"
+);
 
 
     const reports =
@@ -410,8 +411,8 @@ async function loadWeather(){
 
 
         const response = await fetch(
-            "http://127.0.0.1:8000/weather/Nellore"
-        );
+    "https://aegis-ai-backend-6st7.onrender.com/weather/Nellore"
+);
 
 
         const weather = await response.json();
@@ -456,6 +457,3 @@ async function loadWeather(){
 
 // IMPORTANT
 loadWeather();
-
-
-

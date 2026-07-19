@@ -1,9 +1,22 @@
-async function loadGovernmentData(){
+async function loadGovernmentData() {
 
-    const response = await fetch("http://127.0.0.1:8000/emergency");
-    const reports = await response.json();
+    try {
 
-    document.getElementById("activeReports").textContent = reports.length;
+        const response = await fetch(
+            "https://aegis-ai-backend-6st7.onrender.com/emergency"
+        );
+
+        const reports = await response.json();
+
+        document.getElementById("activeReports").textContent = reports.length;
+
+    } catch (error) {
+
+        console.error("Error loading government data:", error);
+
+        document.getElementById("activeReports").textContent = "0";
+
+    }
 
 }
 

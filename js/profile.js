@@ -1,56 +1,52 @@
 const user = JSON.parse(localStorage.getItem("user"));
 
-if(!user){
-    window.location.href="login.html";
+if (!user) {
+    window.location.href = "login.html";
 }
 
+async function loadProfile() {
 
-async function loadProfile(){
-
-    try{
+    try {
 
         const response = await fetch(
-            `http://127.0.0.1:8000/profile/${user.email}`
+            `https://aegis-ai-backend-6st7.onrender.com/profile/${encodeURIComponent(user.email)}`
         );
-
 
         const data = await response.json();
 
+        if (!response.ok) {
+            alert(data.detail || "Unable to load profile");
+            return;
+        }
 
         document.getElementById("profileName").textContent =
-        data.name;
-
+            data.name;
 
         document.getElementById("profileRole").textContent =
-        data.role;
-
+            data.role;
 
         document.getElementById("name").textContent =
-        data.name;
-
+            data.name;
 
         document.getElementById("email").textContent =
-        data.email;
-
+            data.email;
 
         document.getElementById("phone").textContent =
-        data.phone || "Not Available";
-
+            data.phone || "Not Available";
 
         document.getElementById("role").textContent =
-        data.role;
-
+            data.role;
 
     }
-    catch(error){
 
-        console.log(error);
+    catch (error) {
 
-        alert("Backend not running");
+        console.error(error);
+
+        alert("Backend not connected");
 
     }
 
 }
-
 
 loadProfile();
