@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aegis AI Assistant</title>
+
+<link rel="stylesheet" href="css/chatbot.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="chat-container">
+
+
+<header>
+
+<h1>
+<i class="fa-solid fa-robot"></i>
+Aegis AI Assistant
+</h1>
+
+
+<button onclick="window.location.href='dashboard.html'">
+← Dashboard
+</button>
+
+</header>
+
+
+
+<div class="chat-box" id="chatBox">
+
+
+<div class="message bot">
+
+<i class="fa-solid fa-robot"></i>
+
+<div>
+
+<p>
+Hello 👋 I am Aegis AI Emergency Assistant.
+</p>
+
+<p>
+I can help with floods, accidents, medical emergencies, disasters and safety guidance.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="quick-actions">
+
+
+<button onclick="sendQuick('Flood emergency help')">
+🌊 Flood Help
+</button>
+
+
+<button onclick="sendQuick('Medical emergency')">
+🏥 Medical
+</button>
+
+
+<button onclick="sendQuick('Fire accident help')">
+🔥 Fire
+</button>
+
+
+<button onclick="sendQuick('Earthquake safety')">
+🌎 Earthquake
+</button>
+
+
+</div>
+
+
+
+
+<div class="input-area">
+
+
+<input 
+id="userInput"
+placeholder="Ask Aegis AI anything..."
+/>
+
+
+<button onclick="sendMessage()">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="js/chatbot.js"></script>
+
+
+</body>
+
+</html>

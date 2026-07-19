@@ -1,0 +1,41 @@
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-chart-line"></i>
+Emergency Reports
+</h1>
+
+<button onclick="window.location.href='dashboard.html'">
+← Dashboard
+</button>
+
+</header>
+
+<div class="filters">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search reports...">
+
+<select id="severityFilter">
+<option value="All">All Severity</option>
+<option value="Low">Low</option>
+<option value="Medium">Medium</option>
+<option value="High">High</option>
+<option value="Critical">Critical</option>
+</select>
+
+</div>
+
+<div id="reportsContainer"></div>
+
+</div>
+
+<script src="js/reports.js"></script>
+
+</body>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aegis AI Profile</title>
+
+<link rel="stylesheet" href="css/profile.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-user"></i>
+My Profile
+</h1>
+
+<button onclick="window.location.href='dashboard.html'">
+<i class="fa-solid fa-arrow-left"></i>
+Dashboard
+</button>
+
+</header>
+
+<div class="profile-card">
+
+<div class="avatar">
+<i class="fa-solid fa-user"></i>
+</div>
+
+<h2 id="profileName">User</h2>
+
+<p id="profileRole">Emergency Response User</p>
+
+<div class="info">
+
+<p><strong>Name:</strong> <span id="name"></span></p>
+
+<p><strong>Email:</strong> <span id="email"></span></p>
+
+<p><strong>Phone:</strong> <span id="phone"></span></p>
+
+<p><strong>Role:</strong> <span id="role"></span></p>
+
+<p><strong>Reports Submitted:</strong> <span id="reports">0</span></p>
+
+<p><strong>Member Since:</strong> <span id="joined">2026</span></p>
+
+</div>
+
+<button id="editProfile">
+<i class="fa-solid fa-pen"></i>
+Edit Profile
+</button>
+
+</div>
+
+</div>
+
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>

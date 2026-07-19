@@ -1,0 +1,66 @@
+document.querySelector("form").addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+
+    const email = document.querySelector(
+        'input[type="email"]'
+    ).value;
+
+
+    const password = document.querySelector(
+        'input[type="password"]'
+    ).value;
+
+
+
+    try {
+
+        const response = await fetch(
+            `http://127.0.0.1:8000/login?email=${email}&password=${password}`,
+            {
+                method: "POST",
+                headers:{
+                    "accept":"application/json"
+                }
+            }
+        );
+
+
+        const data = await response.json();
+
+
+
+        if(response.ok){
+
+            localStorage.setItem(
+                "user",
+                JSON.stringify(data)
+            );
+
+
+            alert("Login Successful");
+
+
+            window.location.href="dashboard.html";
+
+        }
+
+        else{
+
+            alert(data.detail);
+
+        }
+
+
+    }
+
+    catch(error){
+
+        alert("Backend not connected");
+
+        console.log(error);
+
+    }
+
+});

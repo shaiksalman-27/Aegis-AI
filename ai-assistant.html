@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis AI Assistant</title>
+
+    <link rel="stylesheet" href="css/ai-assistant.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+
+        <div class="logo">
+            <i class="fa-solid fa-robot"></i>
+            <h2>Aegis AI Assistant</h2>
+        </div>
+
+        <a href="dashboard.html" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Dashboard
+        </a>
+
+    </div>
+
+    <div class="chat-box" id="chatBox">
+
+        <div class="bot-message">
+            👋 Hello! I am Aegis AI.
+
+            <br><br>
+
+            I can help with:
+
+            <ul>
+                <li>Flood Safety</li>
+                <li>Fire Safety</li>
+                <li>Earthquake Safety</li>
+                <li>First Aid</li>
+                <li>Emergency Numbers</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="chat-input">
+
+        <input
+        type="text"
+        id="userInput"
+        placeholder="Ask something...">
+
+        <button id="sendBtn">
+            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/ai-assistant.js"></script>
+
+</body>
+</html>

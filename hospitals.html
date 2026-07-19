@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aegis AI - Hospitals & Shelters</title>
+
+<link rel="stylesheet" href="css/hospitals.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-hospital"></i>
+Hospitals & Emergency Shelters
+</h1>
+
+<button onclick="window.location.href='dashboard.html'">
+← Dashboard
+</button>
+
+</header>
+
+
+<div class="search-box">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search hospital, shelter or city...">
+
+    <select id="typeFilter">
+        <option value="All">All</option>
+        <option value="Hospital">Hospital</option>
+        <option value="Shelter">Shelter</option>
+    </select>
+
+</div>
+
+
+<div class="card-container" id="hospitalContainer">
+
+<div class="hospital-card">
+
+<h2>Apollo Hospital</h2>
+
+<p><strong>City:</strong> Hyderabad</p>
+
+<p><strong>Type:</strong> Hospital</p>
+
+<p><strong>Phone:</strong> +91 9876543210</p>
+
+<div class="buttons">
+<a href="tel:+919876543210">
+<button>Call</button>
+</a>
+
+<a href="https://www.google.com/maps/search/Apollo+Hospital+Hyderabad" target="_blank">
+<button>Directions</button>
+</a>
+</div>
+
+</div>
+
+
+<div class="hospital-card">
+
+<h2>AIIMS Delhi</h2>
+
+<p><strong>City:</strong> Delhi</p>
+
+<p><strong>Type:</strong> Hospital</p>
+
+<p><strong>Phone:</strong> +91 9876543211</p>
+
+<div class="buttons">
+<a href="tel:+919876543211">
+<button>Call</button>
+</a>
+
+<a href="https://www.google.com/maps/search/AIIMS+Delhi" target="_blank">
+<button>Directions</button>
+</a>
+</div>
+
+</div>
+
+
+<div class="hospital-card">
+
+<h2>Nellore Relief Camp</h2>
+
+<p><strong>City:</strong> Nellore</p>
+
+<p><strong>Type:</strong> Shelter</p>
+
+<p><strong>Phone:</strong> +91 9876543212</p>
+
+<div class="buttons">
+<a href="tel:+919876543212">
+<button>Call</button>
+</a>
+
+<a href="https://www.google.com/maps/search/Nellore+Relief+Camp" target="_blank">
+<button>Directions</button>
+</a>
+</div>
+
+</div>
+
+
+<div class="hospital-card">
+
+<h2>Visakhapatnam Shelter</h2>
+
+<p><strong>City:</strong> Visakhapatnam</p>
+
+<p><strong>Type:</strong> Shelter</p>
+
+<p><strong>Phone:</strong> +91 9876543213</p>
+
+<div class="buttons">
+<a href="tel:+919876543213">
+<button>Call</button>
+</a>
+
+<a href="https://www.google.com/maps/search/Visakhapatnam+Shelter" target="_blank">
+<button>Directions</button>
+</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/hospitals.js"></script>
+
+</body>
+</html>

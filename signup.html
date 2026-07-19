@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aegis AI - Signup</title>
+
+    <link rel="stylesheet" href="css/signup.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="signup-container">
+
+    <div class="signup-card">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h1>Aegis AI</h1>
+
+        </div>
+
+        <h2>Create Account</h2>
+
+        <p>Join Aegis AI emergency response network</p>
+
+        <form>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                type="text"
+                id="fullName"
+                placeholder="Full Name"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                type="email"
+                placeholder="Email Address"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <input
+                type="tel"
+                placeholder="Phone Number"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-users"></i>
+
+                <select id="userRole" required>
+
+                    <option value="">Select Role</option>
+                    <option value="Citizen">Citizen</option>
+                    <option value="NGO">NGO</option>
+                    <option value="Volunteer">Volunteer</option>
+                    <option value="Government">Government</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                required>
+
+            </div>
+
+            <button type="submit">
+
+                Create Account
+
+            </button>
+
+        </form>
+
+        <div class="login-link">
+
+            Already have an account?
+
+            <a href="login.html">Login</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/signup.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aegis AI Settings</title>
+
+<link rel="stylesheet" href="css/settings.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-gear"></i>
+Settings
+</h1>
+
+<button onclick="window.location.href='dashboard.html'">
+<i class="fa-solid fa-arrow-left"></i>
+Dashboard
+</button>
+
+</header>
+
+<div class="settings-card">
+
+<h2>Application Settings</h2>
+
+<div class="setting">
+<label>🌙 Dark Mode</label>
+<input type="checkbox" id="darkMode">
+</div>
+
+<div class="setting">
+<label>🔔 Notifications</label>
+<input type="checkbox" id="notifications" checked>
+</div>
+
+<div class="setting">
+<label>📍 Location Access</label>
+<input type="checkbox" id="location" checked>
+</div>
+
+<div class="setting">
+<label>🤖 AI Voice Responses</label>
+<input type="checkbox" id="voice">
+</div>
+
+<div class="setting">
+<label>📧 Email Alerts</label>
+<input type="checkbox" id="emailAlerts">
+</div>
+
+<button id="saveSettings">
+<i class="fa-solid fa-floppy-disk"></i>
+Save Settings
+</button>
+
+</div>
+
+</div>
+
+<script src="js/settings.js"></script>
+
+</body>
+</html>

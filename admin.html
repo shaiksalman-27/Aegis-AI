@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Aegis AI Admin Panel</title>
+
+
+<link rel="stylesheet" href="css/admin.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<!-- Leaflet Map CSS -->
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<header>
+
+
+<h1>
+<i class="fa-solid fa-user-shield"></i>
+Admin Panel
+</h1>
+
+
+
+<button onclick="window.location.href='dashboard.html'">
+
+<i class="fa-solid fa-arrow-left"></i>
+Dashboard
+
+</button>
+
+
+</header>
+
+
+
+
+
+<!-- ================= STATS ================= -->
+
+
+<section class="stats">
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h2 id="totalReports">
+0
+</h2>
+
+<p>
+Total Reports
+</p>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2>
+356
+</h2>
+
+<p>
+Users
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-hospital"></i>
+
+<h2>
+42
+</h2>
+
+<p>
+Hospitals
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-handshake-angle"></i>
+
+<h2>
+58
+</h2>
+
+<p>
+Volunteers
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+<!-- ================= EMERGENCY REPORTS ================= -->
+
+
+<section class="reports">
+
+
+<h2>
+<i class="fa-solid fa-triangle-exclamation"></i>
+Emergency Reports
+</h2>
+
+
+
+<div id="adminReports">
+
+<p>
+Loading reports...
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= LIVE MAP ================= -->
+
+
+<section class="map-section">
+
+
+<h2>
+
+<i class="fa-solid fa-map-location-dot"></i>
+
+Live Crisis Map
+
+</h2>
+
+
+
+<div id="adminMap"></div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ================= USERS ================= -->
+
+
+<section class="users">
+
+
+<h2>
+
+<i class="fa-solid fa-users"></i>
+
+Registered Users
+
+</h2>
+
+
+
+<div id="adminUsers">
+
+<p>
+Loading users...
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+<!-- Leaflet JS -->
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+
+<script src="js/admin.js"></script>
+
+
+
+</body>
+
+
+</html>
